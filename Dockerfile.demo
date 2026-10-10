@@ -1,0 +1,2 @@
+FROM lakshaywalia666/portfolio-demos:php-runtime-20261010-1
+COPY ./ /var/www/html/
