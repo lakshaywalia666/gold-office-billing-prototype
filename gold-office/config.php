@@ -29,13 +29,8 @@ if (session_status() === PHP_SESSION_NONE) {
 $dbFile = PRIVATE_PATH . '/db.php';
 define('DB_CONFIG_FILE', $dbFile);
 if (!is_file($dbFile)) {
-    http_response_code(500);
-    header('Content-Type: text/html; charset=utf-8');
-    echo '<h1>Setup problem</h1>';
-    echo '<p><strong>Database config file was not found.</strong></p>';
-    echo '<p>Expected location: <code>' . htmlspecialchars($dbFile, ENT_QUOTES, 'UTF-8') . '</code></p>';
-    echo '<p>Upload <code>private_gold</code> beside <code>public_html</code>, not inside <code>public_html/gold-office</code>.</p>';
-    exit;
+    http_response_code(503);
+    exit('Office module is not configured. This portfolio copy does not include private database settings or records.');
 }
 
 require_once $dbFile;

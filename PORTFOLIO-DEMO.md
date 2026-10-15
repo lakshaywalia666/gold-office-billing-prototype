@@ -1,7 +1,3 @@
-# JMD Gold Office: portfolio demonstration
+# Partial demo
 
-PHP gold-buying office, customer, billing and branch workflows.
-
-These images contain the cleaned application source, without production databases or private configuration. They are stored in a private Docker Hub repository. Runtime secrets are supplied by the local demo launcher.
-
-- `lakshaywalia666/portfolio-demos:jmd-gold-office-20261010-1`
+The public landing page works. The office database schema is missing; admin and billing workflows are not verified. Original business details and images were removed.
